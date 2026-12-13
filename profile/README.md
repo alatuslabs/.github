@@ -13,9 +13,10 @@
 </p>
 
 <p align="center">
+  <a href="https://onde.earth"><strong>onde</strong></a> &middot; City and country APIs for autocomplete, reverse geocoding, flags, and time zones.<br />
+  <a href="https://lugara.me"><strong>lugara</strong></a> &middot; Travel tracking on a 3D globe with custom print posters and MCP support.
+</p>
+
+<p align="center">
   <a href="https://alatus.dev">alatus.dev</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://onde.earth">onde</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://lugara.me">lugara</a>
 </p>
